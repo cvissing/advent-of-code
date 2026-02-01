@@ -3,13 +3,19 @@ def main():
         content = file.read()
 
     floor = 0
+    count = 0
+
     for i in content:
+        count += 1
         if i == '(':
             floor += 1
         else:
             floor -= 1
+            if floor < 0:
+                break
 
     print(floor)
+    print(count)
 
 
 # Entry point: Only runs when the script is executed directly
