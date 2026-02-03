@@ -14,8 +14,8 @@ def main():
             if floor < 0:
                 break
 
-    print(floor)
-    print(count)
+    print(f"Floor: {floor}")
+    print(f"Move(s): {count}")
 
 
 # Entry point: Only runs when the script is executed directly
